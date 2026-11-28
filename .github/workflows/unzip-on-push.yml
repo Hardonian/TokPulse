@@ -1,4 +1,4 @@
-/* TokPulse — © Hardonia. MIT. */
+# TokPulse — © Hardonia. MIT.
 name: Unzip On Push
 on:
   push:

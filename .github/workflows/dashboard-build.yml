@@ -1,4 +1,4 @@
-/* TokPulse — © Hardonia. MIT. */
+# TokPulse — © Hardonia. MIT.
 name: Dashboard Build
 on:
   push: { branches: [ "main" ] }
