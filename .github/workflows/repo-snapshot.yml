@@ -12,9 +12,9 @@ jobs:
         with: { fetch-depth: 0 }
       - name: Make tarball
         run: |
-          tar -czf tokpulse-$(date +%Y%m%d).tar.gz \
+          tar -czf "$RUNNER_TEMP/tokpulse-$(date +%Y%m%d).tar.gz" \
             --exclude="./.git" --exclude="./var/log" --exclude="./var/data" .
       - uses: actions/upload-artifact@v4
         with:
           name: repo-snapshot
-          path: tokpulse-*.tar.gz
+          path: ${{ runner.temp }}/tokpulse-*.tar.gz
