@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "prisma": "^7.10.1",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }

@@ -16,10 +16,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@apollo/client": "^4.3.10",
+    "@apollo/client": "^4.3.11",
     "@shopify/app-bridge": "^3.7.12",
     "@shopify/app-bridge-react": "^4.3.1",
-    "@shopify/cli": "^5.2.3",
+    "@shopify/cli": "^5.2.8",
     "@shopify/graphql-client": "^2.0.1",
     "@shopify/hydrogen": "^2026.10.4",
     "@shopify/hydrogen-react": "^2026.4.6",
@@ -29,24 +29,24 @@
     "axios": "^1.22.0",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.18",
-    "framer-motion": "^15.0.2",
+    "framer-motion": "^15.0.3",
     "graphql": "^17.1.0",
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "recharts": "^3.11.3",
     "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "autoprefixer": "^10.7.1",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.4"
   },
   "engines": {
